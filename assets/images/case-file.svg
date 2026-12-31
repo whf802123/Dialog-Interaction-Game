@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 510" width="540" height="510">
+<defs>
+<radialGradient id="lamp" cx="25%" cy="22%" r="80%"><stop stop-color="#fff1c9"/><stop offset="1" stop-color="#29282b"/></radialGradient>
+<linearGradient id="wood" x2="1" y2="1"><stop stop-color="#744634"/><stop offset="1" stop-color="#211310"/></linearGradient>
+<pattern id="rule" width="480" height="42" patternUnits="userSpaceOnUse"><path d="M0 41H480" stroke="#968974"/></pattern>
+</defs>
+<rect width="540" height="510" fill="url(#wood)"/>
+<g transform="translate(48 24) rotate(-2 220 120)">
+<rect x="6" y="8" width="444" height="240" fill="#170d0c" opacity=".65"/>
+<rect width="444" height="240" fill="#f8f0dc"/>
+<g transform="translate(12 10) scale(1.61)">
+<rect width="260" height="116" fill="url(#lamp)"/>
+<path d="M0 84L260 79V116H0Z" fill="#513e31"/>
+<path d="M11 53L33 8H78L97 53Z" fill="#ffe2a2"/>
+<path d="M54 53V86M34 86H74" stroke="#423127" stroke-width="6"/>
+<ellipse cx="163" cy="99" rx="55" ry="6" fill="#231d19"/>
+<path d="M135 24H159V39Q174 44 174 54V96Q148 103 120 96V54Q120 44 135 39Z" fill="#321f18" stroke="#b78252"/>
+<rect x="132" y="16" width="30" height="13" rx="2" fill="#171518"/>
+<path d="M121 58Q148 62 173 58V86Q148 91 121 86Z" fill="#e7dabb"/>
+<text x="147" y="79" fill="#47392f" text-anchor="middle" font-size="17">Rx</text>
+<path d="M140 31V40L127 51V88" stroke="#fff1ba" stroke-width="3" fill="none" opacity=".38"/>
+<text x="250" y="110" fill="#ffdb92" font-family="monospace" font-size="14" text-anchor="end">10:08 AM</text>
+</g>
+<text x="22" y="226" font-family="monospace" font-size="20" fill="#403631">Exhibit A / Uncropped print</text>
+</g>
+<g transform="translate(30 280) rotate(1 240 100)" fill="#37281e" font-family="Georgia,serif">
+<rect width="480" height="202" fill="#e8d7af"/>
+<rect width="480" height="176" fill="url(#rule)"/>
+<path d="M22 0V202" stroke="#a26450"/>
+<text x="36" y="32" font-size="24" font-weight="bold">VILLA DELIVERY REGISTER</text>
+<text x="36" y="75" font-size="26">10:26 AM   /   Pharmacy</text>
+<text x="36" y="117" font-size="25">One sealed prescription</text>
+<text x="36" y="159" font-size="22">Received by</text>
+<text x="180" y="160" font-size="35" font-style="italic" fill="#233753">Benjamin</text>
+<text x="452" y="191" text-anchor="end" font-size="15">House copy</text>
+</g></svg>

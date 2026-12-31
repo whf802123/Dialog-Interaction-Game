@@ -12,7 +12,7 @@ const textNodesXml = `
 
 
   <textNode id="2">
-  <text>“Detective, meet me at the villa at two this afternoon. Come alone. Tell no one.” Below the address, a thumbprint smudges the ink where a signature ought to be. You have two hours, and you’ve seen that crest in the wax before.</text>
+  <text>“Detective, meet me at the old villa at two. Bring the original photograph of the medicine bottle. Come alone.” No signature. Last month you gave the police a close-up of the label. You pocket the original. A tax investigator’s card is still clipped to the file from last month. You take that too. You have two hours. Where have you seen that seal before?</text>
   <options>
   <option nextText="3">
   <text>Head straight to the villa</text>
@@ -34,14 +34,16 @@ const textNodesXml = `
 
 
   <textNode id="3">
-  <text>The villas here stand so far apart that you can barely see one from the next. You park down the road. At the address in the letter, a guard stands on the front steps, watching you approach.</text>
+  <text>The villas here stand so far apart that you can barely see one from the next. You park down the road. At the address in the letter, a guard stands on the steps. You hear him say into his phone, “Benjamin, how many more people are you sending?”</text>
   <options>
   <option nextText="22">
     <text>Approach the guard</text>
+  <setState><information>true</information></setState>
   </option>
 
   <option nextText="14">
     <text>Circle around back</text>
+  <setState><information>true</information></setState>
   </option>
   </options>
   <img>bodyguard.png</img>
@@ -118,7 +120,7 @@ const textNodesXml = `
 
 
   <textNode id="42">
-  <text>The tobacco company’s tax returns tell one story. Its ledgers tell another. You copy a few figures to look busy. An hour later, one of the men stretches. “Anyone fancy a cigar out back?” His partner is already at the door.</text>
+  <text>The tobacco company’s books show payments missing from its tax returns. Beneath them you spot the villa’s delivery register. “Benjamin wants the delivery page from the morning his father got sick. He says the doctor’s after it too,” one man says. “After a smoke. Coming?”</text>
   <options>
   <option nextText="40">
   <text>Join them outside</text>
@@ -133,7 +135,7 @@ const textNodesXml = `
 
 
   <textNode id="40">
-  <text>Halfway through his cigar, one man checks his watch. “Let’s see if our friend feels like talking.” He unlocks the back door. You follow him down a flight of damp stone steps. Behind a second door, a man sits slumped in a chair, wrists cuffed. You know that face. It’s Mr. Edward’s doctor.</text>
+  <text>Halfway through his cigar, one man checks his watch. “Let’s see if our friend feels like talking.” He unlocks the back door. You follow him down a flight of damp stone steps. Behind a second door, a man sits slumped in a chair, wrists cuffed to a radiator. You know that face. It’s Mr. Edward’s doctor.</text>
   <options>
    <option nextText="44">
   <text>Keep quiet and watch</text>
@@ -144,33 +146,32 @@ const textNodesXml = `
 
 
   <textNode id="44">
-  <text>“Wake up, Doc. Where did Edward hide the treasure?” The doctor opens his eyes. For a second, he looks straight at you. “I’m not telling you a thing.” The other man comes down the stairs, cracking his knuckles.</text>
+  <text>“Who else has a copy of that delivery page?” The doctor looks straight at you. “Detective, did you bring the photograph?” The man turns. For a moment nobody moves.</text>
   <options>
-  <option nextText="61">
-  <text>Talk them out of it</text>
-  </option>
-
-   <option nextText="62">
-  <text>Keep your cover and watch</text>
-  </option>
+    <option nextText="61">
+      <text>Play along and ask to question him alone</text>
+    </option>
+    <option nextText="62">
+      <text>Dismiss his words and stay undercover</text>
+    </option>
   </options>
   <img>doctor.png</img>
   </textNode>
 
 
   <textNode id="61">
-  <text>“Give him another day or two on an empty stomach,” you say. “He’ll talk.” The man lowers his fist. “Lucky you, Doc.” The doctor gives you a small nod. Later, back in the attic, you hear two familiar voices arguing outside.</text>
+  <text>“Benjamin hired me to check his story. Leave us alone or explain to him why you didn’t.” The men exchange a look. One tosses you the cuff key. As soon as they leave, the doctor whispers, “I wrote the letter. Benjamin wanted me blamed for the poisoning so his father would strike me from the will. We need the register upstairs.”</text>
   <options>
-  <option nextText="48">
-  <text>See who’s outside</text>
-  </option>
+    <option nextText="47">
+      <text>Unlock the cuffs</text>
+    </option>
   </options>
   <img>doctor.png</img>
   </textNode>
 
 
   <textNode id="62">
-  <text>You keep quiet while they beat him. On the way out, you can’t bring yourself to meet his eyes. Back in the attic, you’re still staring at the same column of figures when you hear two familiar voices raised outside.</text>
+  <text>“He’s delirious,” you say, avoiding his eyes. The men leave him cuffed and take you back upstairs. Outside, a car brakes hard. Through the open window you hear a man shout, “Security! Where’s the doctor? His assistant says he missed his check-in.”</text>
   <options>
   <option nextText="48">
   <text>See who’s outside</text>
@@ -181,22 +182,21 @@ const textNodesXml = `
 
 
   <textNode id="41">
-  <text>“I’ve got some catching up to do.” They shrug. “Your loss. These aren’t cheap.” The moment their footsteps fade, you reach for their notes. Beside each payment is a name. You recognize three tax officials. Between these notes and the returns, you have enough to report Edward for bribery and tax evasion.</text>
+  <text>“I’ll catch up on the numbers.” As soon as they leave, you lift the register. A loose page falls out. It lists payments to three tax officials. You have time to take the page and run, or open the register to the morning of the poisoning.</text>
   <options>
-  <option nextText="46">
-  <text>Leave and report Edward</text>
-  </option>
-
-   <option nextText="47">
-  <text>Put the notes back and wait</text>
-  </option>
+    <option nextText="46">
+      <text>Take the tax page and leave</text>
+    </option>
+    <option nextText="69">
+      <text>Check the delivery register</text>
+    </option>
   </options>
   <img>notebook.png</img>
   </textNode>
 
 
   <textNode id="46">
-  <text>You slip out with the records. The next morning’s front page shows the villa in flames. The cause is unknown. Months later, Edward goes to prison for bribery and pays a heavy fine. You still don’t know who wanted you at that house at two.</text>
+  <text>The tax investigator accepts the page. “Where’s the rest?” That night, fire destroys the villa’s records. The doctor is pulled out alive by Edward’s security team. He leaves you a message: “I asked you to bring one photograph. Did you ever look at it?”</text>
   <options>
   <option nextText="-1">
         <text>Reopen the case</text>
@@ -207,11 +207,11 @@ const textNodesXml = `
 
 
   <textNode id="47">
-  <text>You slide the notes back just as the first man reaches the landing. For a while, the only sound is the scratch of pencils. Then a car door slams outside, and two familiar voices start shouting.</text>
+  <text>You free the doctor and text the police your location. “My assistant knows to call security at two fifteen,” he says. A car pulls up. The men hurry to the front gate, leaving the attic empty. You spread the register and the tax records across the table.</text>
   <options>
-  <option nextText="48">
-  <text>See who’s outside</text>
-  </option>
+    <option nextText="70">
+      <text>Check the photograph against the register</text>
+    </option>
   </options>
   <img>car.png</img>
   </textNode>
@@ -229,7 +229,7 @@ const textNodesXml = `
 
 
   <textNode id="4">
-  <text>The crest was stamped on a box of cigars Benjamin gave you last month. His father, Mr. Edward, owns the region’s largest tobacco company. You traced an attempt on Edward’s life to medicine supplied by his private doctor. Edward survived. The doctor went to prison. You dial Benjamin’s number. It’s been disconnected.</text>
+  <text>On a box of cigars. Benjamin gave it to you for solving his father’s poisoning at this very villa. Your photograph tied the bottle to Edward’s doctor. Police arrested him, then released him when the pharmacy’s records cast doubt on your report. You try Benjamin’s number. Disconnected.</text>
   <options>
   <option nextText="3">
     <text>Go to the villa</text>
@@ -244,7 +244,7 @@ const textNodesXml = `
 
 
   <textNode id="5">
-    <text>Tomorrow’s headline reads: “Fire Destroys Secluded Villa.” The address matches the one on the letter. You fish it out of the bin and read the last line again. “Tell no one.”</text>
+    <text>By morning the villa is a black shell. The paper says a doctor was rescued from the cellar after his assistant raised the alarm. You take out the old photograph. At the edge of the frame, almost lost in shadow, is a timestamp.</text>
     <options>
     <option nextText="-1">
         <text>Reopen the case</text>
@@ -270,7 +270,7 @@ const textNodesXml = `
 
 
   <textNode id="7">
-  <text>Benjamin turns the envelope over. “Our old villa. Nobody’s lived there for years.” He glances at the clock. “We’re going to be late. Shall we take my car?”</text>
+  <text>Benjamin reads the line about the photograph twice. “There’s been nobody at that house since Father fell ill.” He reaches for his car keys. “Let’s go together. I’ll call ahead.” Ahead to whom?</text>
   <options>
   <option nextText="20">
     <text>Go with Benjamin</text>
@@ -307,7 +307,7 @@ const textNodesXml = `
 
 
   <textNode id="8">
-  <text>“Father’s fine, thank you. Imagine the doctor doing that after all those years with us.” Benjamin changes the subject. “Did you like the cigars? We only make those for the family. You can’t buy them anywhere.”</text>
+  <text>“Father’s back at work. He still thinks the world of that doctor. Saved his life years ago, you know.” Benjamin closes the study door. “Did you like the cigars? We only make those for the family.”</text>
   <options>
   <option nextText="9">
     <text>“I don’t smoke, but thank you.”</text>
@@ -337,7 +337,7 @@ const textNodesXml = `
 
 
   <textNode id="9">
-  <text>You leave Benjamin’s house and drive to the villa. It’s already past two. No one is waiting outside, but a light burns in the attic.</text>
+  <text>You leave Benjamin’s house. At the villa, the drive is empty. A light burns in the attic. You check your watch. Two minutes past two.</text>
   <options>
   <option nextText="13">
     <text>Knock on the front door</text>
@@ -352,15 +352,18 @@ const textNodesXml = `
 
 
   <textNode id="13">
-  <text>The front door opens a few inches. A guard peers through the gap. “Who are you? What do you want?”</text>
+  <text>The front door opens a few inches. A guard ends a call. “Yes, Benjamin. I’ll check.” He peers through the gap. “Who are you? What do you want?”</text>
   <options>
-  <option nextText="30">
-    <text>Tell him about the letter</text>
-  </option>
-
-  <option nextText="31">
-    <text>“Benjamin sent me to help.”</text>
-  </option>
+    <option nextText="30">
+      <text>Tell him about the letter</text>
+    </option>
+    <option nextText="31">
+      <text>“Benjamin sent me to help.”</text>
+      <requiredState><information>true</information></requiredState>
+    </option>
+    <option nextText="14">
+      <text>Back away and circle the villa</text>
+    </option>
   </options>
      <img>interior.png</img>
   </textNode>
@@ -411,7 +414,7 @@ const textNodesXml = `
 
 
   <textNode id="28">
-  <text>A man sits slumped in a chair, his wrists in handcuffs. It’s Edward’s private doctor. You watched a judge send him to prison last month. What’s he doing here?</text>
+  <text>The man in the chair lifts his head. It’s Edward’s doctor. Last month your photograph put him in police custody. The pharmacy records got him released. Now someone has cuffed him to a radiator. “Did you bring the whole picture?” he whispers.</text>
   <options>
   <option nextText="29">
     <text>Wake the doctor</text>
@@ -422,73 +425,71 @@ const textNodesXml = `
 
 
   <textNode id="29">
-  <text>“Detective?” His voice is barely a whisper. “Aren’t you supposed to be in prison?” you ask. He gives a bitter laugh. “Benjamin switched the medicine. He found out his father had left me the family treasure in his will. He thought a conviction would cost me the inheritance.”</text>
+  <text>“You sent the letter?” He nods. “I used the last of my old stationery from this house. I needed the person who took that photograph. I asked the caretaker to set out the delivery register. He must have tipped off Benjamin. His men were waiting for me in the study. They want to know if I made a copy.”</text>
   <options>
-  <option nextText="35">
-    <text>Offer your coat and ask why</text>
-  </option>
+    <option nextText="35">
+      <text>Offer your coat and ask about Benjamin</text>
+    </option>
   </options>
      <img>doctor.png</img>
   </textNode>
 
 
   <textNode id="35">
-  <text>You drape your coat over his shoulders. “Why leave it to you?” He pulls the collar tight. “Benjamin only visited when he needed money. I think Edward wanted to teach him a lesson. Benjamin has friends on the force. They got me out of prison and brought me here. Now he wants to know where the treasure is.”</text>
+  <text>“Why would Benjamin care about a delivery?” You wrap your coat around him. “After I saved Edward’s life, he left me his coin collection in his will. Benjamin wanted me convicted so his father would cut me out.” The cuffs scrape against the radiator. “Look at the time in your photo. Then find the book.”</text>
   <options>
-  <option nextText="37">
-    <text>“Did you send the letter?”</text>
-  </option>
-  <option nextText="38">
-    <text>“Who else is here?”</text>
-  </option>
+    <option nextText="37">
+      <text>“Who knows you’re here?”</text>
+    </option>
+    <option nextText="38">
+      <text>“How many men are here?”</text>
+    </option>
   </options>
      <img>coat.png</img>
   </textNode>
 
 
   <textNode id="37">
-  <text>“A letter? Detective, look at my hands.” He lifts his wrists as far as the cuffs will allow. “They haven’t even let me hold a spoon.”</text>
+  <text>“I had permission to collect my things. I didn’t know who in the family I could trust. My assistant has instructions: if I don’t call by a quarter past two, she’s to alert Edward’s head of security. I trust him.”</text>
   <options>
-  <option nextText="38">
-    <text>“Who else is here?”</text>
-  </option>
-
-  <option nextText="39">
-    <text>Help him escape</text>
-  </option>
+    <option nextText="38">
+      <text>“How many men are here?”</text>
+    </option>
+    <option nextText="39">
+      <text>Call for help</text>
+    </option>
   </options>
      <img>envelope.png</img>
   </textNode>
 
 
   <textNode id="38">
-  <text>“Three men. One at the front door, two upstairs. They’re all armed.” He lowers his voice. “The one at the door has the keys.”</text>
+  <text>“Three hired men. One at the front, two upstairs. The one who brought me down here has the cuff key. He said he’d be back at a quarter past two.”</text>
   <options>
-  <option nextText="37">
-    <text>“Did you send the letter?”</text>
-  </option>
-
-  <option nextText="39">
-    <text>Help him escape</text>
-  </option>
+    <option nextText="37">
+      <text>“Who knows you’re here?”</text>
+    </option>
+    <option nextText="39">
+      <text>Call for help</text>
+    </option>
   </options>
      <img>gun.png</img>
   </textNode>
 
 
   <textNode id="39">
-  <text>You help him to his feet. “Wait. Don’t call the police. I don’t know who’s on Benjamin’s payroll. Call Edward instead. Tell him to bring help.” He recites a number from memory.</text>
+  <text>The doctor gives you Edward’s private number. “If he knows what his son’s doing, we’ll hear it in his voice.” You send your location and a request for police assistance first. Then you dial.</text>
   <options>
-  <option nextText="50">
-    <text>Call Edward</text>
-  </option>
+    <option nextText="50">
+      <text>Leave a message if he doesn’t answer</text>
+    </option>
   </options>
      <img>phone.png</img>
   </textNode>
 
 
   <textNode id="50">
-  <text>The phone rings until the line goes dead. “You may have to find him yourself,” the doctor says. Overhead, a lock clicks. Footsteps start down the stairs.</text>
+  <text>No answer. You leave a message: “Your doctor is being held in the cellar of the old villa.” A key turns upstairs. The doctor mouths a warning as footsteps come down the stairs.</text>
   <options>
   <option nextText="51">
     <text>Hide behind the door</text>
@@ -525,37 +526,35 @@ const textNodesXml = `
 
 
   <textNode id="53">
-  <text>“Find the old accounts,” he gasps. “Edward kept them in his study. Bribes, unpaid taxes, the lot. Benjamin figured his father would sign a new will to keep those books out of court.” Your phone rings. Edward is calling back.</text>
+  <text>You take the cuff key and free the doctor. “Benjamin wanted the delivery page gone,” the man says. “The tax books were different. He wanted those intact. Said his father would sign a new will to keep them quiet.” Your phone lights up. Edward is calling back.</text>
   <options>
-  <option nextText="54">
-    <text>Answer the call</text>
-  </option>
-
-  <option nextText="55">
-    <text>Ignore it and take the evidence</text>
-  </option>
+    <option nextText="54">
+      <text>Answer Edward</text>
+    </option>
+    <option nextText="55">
+      <text>Get the doctor out now</text>
+    </option>
   </options>
      <img>phone.png</img>
   </textNode>
 
 
   <textNode id="54">
-  <text>“Detective, it’s Edward. Have you found my doctor? I sent you the letter. I meant to meet you at two, but the IRS had a few questions for me.” You hear an engine over the line. “I’m on my way. Please wait for me.”</text>
+  <text>“I just got your message. The doctor’s assistant just called my security chief. We’re nearly there.” Edward hesitates. “Detective, did they get into my accounts?” The doctor points to the study across the hall.</text>
   <options>
-  <option nextText="55">
-    <text>Leave and report Edward</text>
-  </option>
-
-  <option nextText="56">
-    <text>Wait for Edward</text>
-  </option>
+    <option nextText="55">
+      <text>Leave with the doctor</text>
+    </option>
+    <option nextText="56">
+      <text>Search the study together</text>
+    </option>
   </options>
      <img>phone.png</img>
   </textNode>
 
 
   <textNode id="55">
-  <text>You get the doctor out, lock the two men in the basement and collect the records upstairs. You hand everything to the one sheriff you trust. By morning, the villa has burned to the ground. The books are safe. Whatever else was in that house is gone.</text>
+  <text>You escort the doctor out to the patrol car and report the kidnapping. That night a fire guts the study. The doctor survives, but there’s no longer a register to compare with your print. You ask to amend your report.</text>
   <options>
   <option nextText="-1">
   <text>Reopen the case</text>
@@ -566,11 +565,11 @@ const textNodesXml = `
 
 
   <textNode id="56">
-  <text>You wait by the basement door. A car pulls up outside. Before the engine cuts out, someone starts shouting. The doctor grips your sleeve. “I know that voice.” You help him up the stairs.</text>
+  <text>The doctor slides a finger under the bottom drawer of the study desk. A shallow tray comes loose. Inside lie the delivery register and a set of private accounts. One column lists payments to tax officials. Outside, tires crunch over gravel.</text>
   <options>
-  <option nextText="57">
-    <text>Step outside with the doctor</text>
-  </option>
+    <option nextText="70">
+      <text>Compare the register with your print</text>
+    </option>
   </options>
      <img>car.png</img>
   </textNode>
@@ -592,7 +591,7 @@ const textNodesXml = `
 
 
   <textNode id="15">
-  <text>Tax returns, more tax returns, then a page headed “Estate of Mr. Edward.” You’re halfway down the list of beneficiaries when a stair creaks. You straighten the stack and get back to your seat before Benjamin returns with the cigars.</text>
+  <text>Under the tax returns lies a draft of Edward’s will. His private collection of gold coins goes to his doctor, “in gratitude for saving my life.” Beside it, in heavy pencil: “If convicted?” A stair creaks. You’re back in your seat when Benjamin returns.</text>
   <options>
   <option nextText="11">
     <text>Ask who inherits the estate</text>
@@ -655,7 +654,7 @@ const textNodesXml = `
 
 
   <textNode id="24">
-  <text>You swing the cigar box. Benjamin collapses, and the lid springs open. Beneath the cigars lies an old key. You pocket it and drive to the villa. It’s past two. A light burns in the attic.</text>
+  <text>The box catches Benjamin on the temple. He drops to his knees, and an old key falls from beneath the cigars. You grab it and leave. By the time you reach the villa it’s just past two. A light burns in the attic.</text>
   <options>
   <option nextText="13">
     <text>Knock on the front door</text>
@@ -699,41 +698,35 @@ const textNodesXml = `
 
 
   <textNode id="57">
-  <text>Edward’s men have restrained Benjamin and the guard. “You brought my doctor back,” Edward says. “I’ll see that you’re well paid.” He turns to the villa. “My son thought he could use those records against me. By tonight there won’t be a scrap of paper left.” The doctor touches your arm.</text>
+  <text>Edward’s men have disarmed the guards. Their chief has found the doctor safe. “His assistant raised the alarm at two fifteen.” “My son meant to blackmail me,” Edward says. “Hand over the records. I’ll burn the lot. You’ll be paid for your discretion.” His men close in. Your phone is still in your hand.</text>
   <options>
-  <option nextText="64">
-    <text>Threaten to expose Edward</text>
-  </option>
-
-  <option nextText="65">
-    <text>Walk away and keep quiet</text>
-  </option>
-
-  <option nextText="66">
-    <text>Let the doctor speak</text>
-  </option>
+    <option nextText="64">
+      <text>Threaten to testify</text>
+    </option>
+    <option nextText="65">
+      <text>Trade the books for silence</text>
+    </option>
   </options>
      <img>Edward.png</img>
   </textNode>
 
 
   <textNode id="48">
-  <text>Edward and Benjamin are shouting at each other. Men in dark suits hold Benjamin and the guard. The two men from the attic try to run, but they’re caught at the gate. “I sent the letter,” Edward tells you. “The IRS kept me late. Now I know what my son was after. I’m burning this place down, books and all.”</text>
+  <text>Edward’s security team pulls the doctor from the cellar. “I sent for you,” the doctor says as they carry him past. “You were meant to look at the photograph.” Edward holds out his hand. “Give me the books. I’ll make it worth your while.” A guard blocks the gate.</text>
   <options>
-  <option nextText="64">
-    <text>Threaten to expose Edward</text>
-  </option>
-
-  <option nextText="65">
-    <text>Walk away and keep quiet</text>
-  </option>
+    <option nextText="64">
+      <text>Threaten to testify</text>
+    </option>
+    <option nextText="65">
+      <text>Take the deal</text>
+    </option>
   </options>
      <img>Edward.png</img>
   </textNode>
 
 
   <textNode id="64">
-  <text>“Burn those records and I’ll testify against you.” Edward looks at the men behind you. Before you can turn, they force you to the ground. Your cheek hits the gravel. The voices fade.</text>
+  <text>“I’ll testify.” Edward nods. His men take your phone and collect the books. By the time the authorities arrive, the study is ablaze. By morning all you have left is your word against his.</text>
   <options>
   <option nextText="-1">
   <text>Try again</text>
@@ -744,7 +737,7 @@ const textNodesXml = `
 
 
   <textNode id="65">
-  <text>You walk away. The next morning, another envelope slides under your office door. Same crest, same red wax. This one is thick with banknotes. There’s no letter inside.</text>
+  <text>You hand over the books and walk away. The next morning, another envelope slides under your office door. Same crest, same red wax. This one is thick with banknotes. There’s no letter inside.</text>
   <options>
   <option nextText="-1">
   <text>Reopen the case</text>
@@ -755,7 +748,7 @@ const textNodesXml = `
 
 
   <textNode id="66">
-  <text>“Edward, when you were ill, you made me promise to tell you the truth, even if it hurt.” The doctor pauses. “It’s your turn.” Edward looks at his son, then hands you the keys to the villa. “Get the books.” The next day, Edward turns himself in and agrees to pay the back taxes and penalties. Benjamin is later convicted of kidnapping and attempted murder. This time, your name makes the front page.</text>
+  <text>“Keep the originals,” you say. “The investigator wants to know if there’s anything on the back of page seven.” Edward looks at the book, then at the police car turning in. “Get my lawyer.” Weeks later the courier confirms Benjamin took the sealed parcel. A search turns up the unopened medicine in his study. Faced with the sealed parcel, Benjamin admits planting the poisoned bottle to frame the doctor and keep his father’s coin collection. The doctor is cleared. You sign a correction to your report and attach the whole photograph.</text>
   <options>
   <option nextText="-1">
   <text>Reopen the case</text>
@@ -765,5 +758,107 @@ const textNodesXml = `
   </textNode>
 
 
-</textNodes>
+<textNode id="69">
+  <text>A note from the caretaker marks the page. “Benjamin, the doctor asked me to put this out for him. He’s coming before two.” From below comes a muffled cry. You text the police the address and report a possible hostage. The men are still outside.</text>
+  <options>
+    <option nextText="70">
+      <text>Lay the photograph beside the register</text>
+    </option>
+  </options>
+  <img>notebook.png</img>
+  </textNode>
+
+  <textNode id="70">
+  <text>The pharmacy confirms it sent only one parcel that morning. The camera and delivery scanner both used network time. The bottle is in the 10:08 AM photo. Benjamin signed for the sealed parcel at 10:26 AM. What does that establish?</text>
+  <options>
+    <option nextText="71">
+      <text>The label proves the doctor supplied the poison.</text>
+    </option>
+    <option nextText="72">
+      <text>The bottle was there before the delivery.</text>
+    </option>
+    <option nextText="73">
+      <text>The signature proves Benjamin poisoned Edward.</text>
+    </option>
+  </options>
+  <img>case-file.svg</img>
+  
+  </textNode>
+
+  <textNode id="71">
+  <text>The label bears the doctor’s name. That was enough for you last month. But a name on a label tells you nothing about when the bottle arrived. You check the timestamp again.</text>
+  <options>
+    <option nextText="70">
+      <text>Review the evidence</text>
+    </option>
+    <option nextText="74">
+      <text>Leave the timing unresolved</text>
+    </option>
+  </options>
+  <img>folder.png</img>
+  </textNode>
+
+  <textNode id="73">
+  <text>Benjamin signed for a parcel. That puts it in his hands, but it doesn’t tell you what he did with it. You draw a line between the two times in your notebook.</text>
+  <options>
+    <option nextText="70">
+      <text>Review the evidence</text>
+    </option>
+    <option nextText="74">
+      <text>Leave the timing unresolved</text>
+    </option>
+  </options>
+  <img>notebook.png</img>
+  </textNode>
+
+  <textNode id="72">
+  <text>Eighteen minutes. The bottle was beside Edward before the sealed prescription arrived. The delivery driver’s name is on the next line. He could confirm who took it. You photograph the register and the payoff ledger. A car stops outside.</text>
+  <options>
+    <option nextText="75">
+      <text>Send both records and the full photo to the investigator</text>
+    </option>
+    <option nextText="57">
+      <text>Keep the only copies on your phone</text>
+    </option>
+  </options>
+  <img>phone.png</img>
+  </textNode>
+
+  <textNode id="74">
+  <text>You pocket the register without making a copy. Outside, Edward’s security team has found the doctor. Edward reaches for the book. “You already made one mistake with that photograph. Shall we forget the whole thing?”</text>
+  <options>
+    <option nextText="64">
+      <text>Refuse and threaten to testify</text>
+    </option>
+    <option nextText="65">
+      <text>Accept his offer</text>
+    </option>
+  </options>
+  <img>Edward.png</img>
+  </textNode>
+
+  <textNode id="75">
+  <text>The tax investigator confirms receipt and asks about page seven. You take the originals outside. Outside, Edward’s security chief has the doctor safe. “His assistant called at a quarter past,” he says. The doctor recognizes your print. “I see you got my letter.” Edward reaches for the books. “Name your price.”</text>
+  <options>
+    <option nextText="66">
+      <text>Hand him the books and show him the reply</text>
+    </option>
+    <option nextText="76">
+      <text>Ask for money to retract your statement</text>
+    </option>
+  </options>
+  <img>Edward.png</img>
+  </textNode>
+
+  <textNode id="76">
+  <text>Edward glances at your phone. “You sent them the books, and now you want me to pay you?” He waves his lawyer over. Your evidence survives. So does a recording of the deal you just tried to make.</text>
+  <options>
+    <option nextText="-1">
+      <text>Reopen the case</text>
+    </option>
+  </options>
+  <img>phone.png</img>
+  </textNode>
+
+  </textNodes>
 `;
