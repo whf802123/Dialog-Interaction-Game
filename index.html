@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link href="styles/game.css" rel="stylesheet">
+    <script defer src="src/story.js"></script>
+    <script defer src="src/game.js"></script>
+    <title>Dialog Interaction Game</title>
+</head>
+
+<body>
+<div id="start-screen" class="container">
+    <h1>Dialog Interaction Game</h1>
+    <button id="start-btn" class="btn">Start</button>
+</div>
+
+<div id="game-container" class="container" style="display: none;">
+    <div id="text" aria-live="polite"></div>
+
+    <div id="option-buttons" class="btn-grid"></div>
+
+</div>
+
+<div id="music-controls">
+    <audio id="background-music" src="assets/audio/BGM.mp3" loop autoplay></audio>
+    <audio id="button-click-sound" src="assets/audio/click.mp3"></audio>
+    <button id="play-button" class="music-button">Play Music</button>
+    <button id="pause-button" class="music-button">Pause Music</button>
+    <button id="exit-btn" class="btn">Exit Game</button>
+</div>
+
+<img id="story-image" alt="Story illustration" style="display: none;" />
+</body>
+</html>
