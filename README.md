@@ -1,4 +1,4 @@
-# Dialog Interaction Game · 别墅疑案
+# The Villa Mystery · 别墅疑案
 
 **[下载简体中文版](https://github.com/whf802123/Dialog-Interaction-Game/raw/refs/heads/master/play/Villa-Mystery-Play-zh-CN.html) · [Download English edition](https://github.com/whf802123/Dialog-Interaction-Game/raw/refs/heads/master/play/Villa-Mystery-Play.html)**
 
@@ -10,6 +10,8 @@
 
 Remember what people tell you. You can challenge an alibi, check a witness’s account, or use an overheard instruction to recover from a failed entry.
 
+**操作**：点击插图可放大，按数字键选择对应选项。打开「手记」可回看本轮剧情与选择。「首页」可暂时离开，点击「继续调查」返回原处。刷新或关闭页面后进度会清空。
+
 Download either standalone HTML file and open it locally in Edge or Chrome. Each edition includes the entire story, illustrations, music and sound effects. No installation or internet connection is needed after download. If you see source code, use **Download raw file** in the [play folder](play/).
 
 A sealed envelope, a remote villa, and two hours to decide what to do. Play as a detective and choose whether to follow the instructions or investigate the sender first.
@@ -20,10 +22,10 @@ A sealed envelope, a remote villa, and two hours to decide what to do. Play as a
 
 Download the repository as a ZIP, extract it, and open **index.html** in a browser. Keep the folders next to the HTML file. No Java server, database, account, or package installation is required.
 
-- Select **Start** and choose a response to advance the story.
+- Select **Open case**. Click a choice or press its number key. Click the illustration to enlarge it, and press Esc to close.
 - Discoveries can unlock new options later. There are 73 story nodes and 14 scenes with a restart choice.
-- **Try again** or **Reopen the case** clears your clues and returns to the opening scene. **Exit Game** returns to the title screen.
-- Use **Play Music** if the browser blocks autoplay. **Pause Music** stops the background track.
+- **Try again** or **Reopen the case** clears your clues and returns to the opening scene. **Menu** returns to the title screen. **Resume** keeps your place until you reload or close the tab.
+- Use **Notes** to revisit earlier scenes and decisions. Select **Play music** or **Pause music** to control the soundtrack.
 
 ## Project layout
 
