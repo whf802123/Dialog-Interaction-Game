@@ -4,7 +4,11 @@
 
 正午，一封匿名信从门缝下滑进侦探事务所。下午两点，老别墅。寄信人只要你带一样东西：上个月那桩投毒案中，你拍下的药瓶原照。
 
-任选一个 HTML 文件下载，双击用 Edge 或 Chrome 打开即可离线游玩。两个版本都包含插图、音乐和音效，剧情分支一致，共 64 个场景、14 个结局节点。若浏览器直接显示源码，请在[文件列表](play/)打开对应文件，点击 **Download raw file**，保存为 `.html` 后再打开。
+留心第一次拜访时听到的证词。之后，你可以拿证物与当事人对质，也可以向目击者求证。潜入失手时，听到的一句话或许能帮你换条路进去。
+
+任选一个 HTML 文件下载，双击用 Edge 或 Chrome 打开即可离线游玩。两个版本都包含插图、音乐和音效，剧情分支一致，共 73 个场景、14 个结局节点。若浏览器直接显示源码，请在[文件列表](play/)打开对应文件，点击 **Download raw file**，保存为 `.html` 后再打开。
+
+Remember what people tell you. You can challenge an alibi, check a witness’s account, or use an overheard instruction to recover from a failed entry.
 
 Download either standalone HTML file and open it locally in Edge or Chrome. Each edition includes the entire story, illustrations, music and sound effects. No installation or internet connection is needed after download. If you see source code, use **Download raw file** in the [play folder](play/).
 
@@ -17,7 +21,7 @@ A sealed envelope, a remote villa, and two hours to decide what to do. Play as a
 Download the repository as a ZIP, extract it, and open **index.html** in a browser. Keep the folders next to the HTML file. No Java server, database, account, or package installation is required.
 
 - Select **Start** and choose a response to advance the story.
-- Discoveries can unlock new options later. There are 64 story nodes and 14 scenes with a restart choice.
+- Discoveries can unlock new options later. There are 73 story nodes and 14 scenes with a restart choice.
 - **Try again** or **Reopen the case** clears your clues and returns to the opening scene. **Exit Game** returns to the title screen.
 - Use **Play Music** if the browser blocks autoplay. **Pause Music** stops the background track.
 
